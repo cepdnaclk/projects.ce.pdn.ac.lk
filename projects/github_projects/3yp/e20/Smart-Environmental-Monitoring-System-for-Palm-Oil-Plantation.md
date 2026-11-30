@@ -13,7 +13,7 @@ cover_url: https://cepdnaclk.github.io/e20-3yp-Smart-Environmental-Monitoring-Sy
 thumbnail_url: https://cepdnaclk.github.io/e20-3yp-Smart-Environmental-Monitoring-System-for-Palm-Oil-Plantation/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e20-3yp-Smart-Environmental-Monitoring-System-for-Palm-Oil-Plantation
 page_url: https://cepdnaclk.github.io/e20-3yp-Smart-Environmental-Monitoring-System-for-Palm-Oil-Plantation
-forks: 2
+forks: 3
 watchers: 1
 stars: 1
 started_on: "2024-12-12T18:10:56Z"

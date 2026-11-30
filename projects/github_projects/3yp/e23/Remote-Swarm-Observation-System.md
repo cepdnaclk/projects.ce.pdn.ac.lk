@@ -1,7 +1,7 @@
 ---
 layout: project_page
-title: dual arm swarm tracker
-permalink: /3yp/e23/dual-arm-swarm-tracker/
+title: Remote Swarm Observation System
+permalink: /3yp/e23/Remote-Swarm-Observation-System/
 description: A distributed dual-arm observation system for swarm robotics. Overhead
   cameras track robot locations, directing two coordinated robotic arms to automatically
   follow targets and stream live, close-up video. It features automated zone handoffs
@@ -11,7 +11,7 @@ parent: E23 Cyber-Physical Systems Projects
 grand_parent: Cyber-Physical Systems Projects
 cover_url: /data/categories/3yp/cover_page.jpg
 thumbnail_url: /data/categories/3yp/thumbnail.jpg
-repo_url: https://github.com/cepdnaclk/e23-3yp-dual-arm-swarm-tracker
+repo_url: https://github.com/cepdnaclk/e23-3yp-Remote-Swarm-Observation-System
 page_url: null
 forks: 0
 watchers: 0
