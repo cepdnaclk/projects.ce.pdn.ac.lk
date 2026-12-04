@@ -15,8 +15,8 @@ thumbnail_url: /data/categories/3yp/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e22-3yp-AgriScout
 page_url: https://cepdnaclk.github.io/e22-3yp-AgriScout
 forks: 0
-watchers: 0
-stars: 0
+watchers: 1
+stars: 1
 started_on: "2026-10-14T15:13:54Z"
 ---
 
