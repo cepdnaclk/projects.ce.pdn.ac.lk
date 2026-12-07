@@ -13,8 +13,8 @@ thumbnail_url: /data/categories/co543/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e23-co543-PCB-Bare-Board-Defect-Detection
 page_url: https://cepdnaclk.github.io/e23-co543-PCB-Bare-Board-Defect-Detection
 forks: 1
-watchers: 0
-stars: 0
+watchers: 1
+stars: 1
 started_on: "2026-07-06T18:41:58Z"
 ---
 
