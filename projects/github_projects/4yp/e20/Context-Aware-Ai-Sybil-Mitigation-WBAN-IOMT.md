@@ -12,8 +12,8 @@ thumbnail_url: /data/categories/4yp/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e20-4yp-Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT
 page_url: https://cepdnaclk.github.io/e20-4yp-Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT
 forks: 1
-watchers: 0
-stars: 0
+watchers: 1
+stars: 1
 started_on: "2026-01-21T08:37:40Z"
 ---
 
