@@ -2,10 +2,8 @@
 layout: project_page
 title: Smart Laser Distance Meter
 permalink: /3yp/e21/Smart-Laser-Distance-Meter/
-description: A smart laser distance meter that combines LiDAR and IMU sensing to provide
-  high-accuracy measurements, automatic area and volume calculations, and real-time
-  2D floor plan generation. The system uses an ESP32 and a mobile app for visualization,
-  storage, and export.
+description: Handheld ESP32 + TF-Luna LiDAR meter with a Flutter app that builds 2D/3D
+  floor plans with area and volume, AR scanning and PDF/DXF export.
 has_children: false
 parent: E21 Cyber-Physical Systems Projects
 grand_parent: Cyber-Physical Systems Projects
@@ -19,4 +17,4 @@ stars: 1
 started_on: "2026-01-25T16:47:52Z"
 ---
 
-A smart laser distance meter that combines LiDAR and IMU sensing to provide high-accuracy measurements, automatic area and volume calculations, and real-time 2D floor plan generation. The system uses an ESP32 and a mobile app for visualization, storage, and export.
+Handheld ESP32 + TF-Luna LiDAR meter with a Flutter app that builds 2D/3D floor plans with area and volume, AR scanning and PDF/DXF export.
