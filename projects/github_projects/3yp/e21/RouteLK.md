@@ -12,7 +12,7 @@ cover_url: https://cepdnaclk.github.io/e21-3yp-RouteLK/data/cover_page.jpg
 thumbnail_url: https://cepdnaclk.github.io/e21-3yp-RouteLK/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e21-3yp-RouteLK
 page_url: https://cepdnaclk.github.io/e21-3yp-RouteLK
-forks: 4
+forks: 5
 watchers: 2
 stars: 2
 started_on: "2026-01-26T05:40:33Z"

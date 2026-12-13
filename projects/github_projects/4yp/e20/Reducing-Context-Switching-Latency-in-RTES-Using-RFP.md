@@ -8,7 +8,7 @@ has_children: false
 parent: E20 Undergraduate Research Projects
 grand_parent: Undergraduate Research Projects
 cover_url: https://cepdnaclk.github.io/e20-4yp-Reducing-Context-Switching-Latency-in-RTES-Using-RFP/data/cover_page.jpg
-thumbnail_url: https://cepdnaclk.github.io/e20-4yp-Reducing-Context-Switching-Latency-in-RTES-Using-RFP/data/thumbnail.jpg
+thumbnail_url: /data/categories/4yp/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e20-4yp-Reducing-Context-Switching-Latency-in-RTES-Using-RFP
 page_url: https://cepdnaclk.github.io/e20-4yp-Reducing-Context-Switching-Latency-in-RTES-Using-RFP
 forks: 0
