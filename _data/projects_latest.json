@@ -1,72 +1,72 @@
 {
-  "e22-3yp-AgriScout": {
-    "projName": "AgriScout",
-    "batch": "E22",
+  "e21-3yp-RouteLK": {
+    "projName": "RouteLK",
+    "batch": "E21",
     "category": {
       "title": "Cyber-Physical Systems Projects",
       "code": "3yp",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
     },
-    "repo_url": "https://github.com/cepdnaclk/e22-3yp-AgriScout",
-    "project_url": "/3yp/e22/AgriScout/",
-    "page_url": "https://cepdnaclk.github.io/e22-3yp-AgriScout",
-    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-AgriScout",
+    "repo_url": "https://github.com/cepdnaclk/e21-3yp-RouteLK",
+    "project_url": "/3yp/e21/RouteLK/",
+    "page_url": "https://cepdnaclk.github.io/e21-3yp-RouteLK",
+    "api_url": "https://api.github.com/repos/cepdnaclk/e21-3yp-RouteLK",
     "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
-    "created_at": "2026-10-14T15:13:54Z",
-    "updated_at": "2026-12-04T05:41:23Z",
-    "forks_count": 0,
-    "stars_count": 1,
-    "watchers_count": 1,
-    "language": "JavaScript",
+    "created_at": "2026-01-26T05:40:33Z",
+    "updated_at": "2026-12-11T23:31:32Z",
+    "forks_count": 5,
+    "stars_count": 2,
+    "watchers_count": 2,
+    "language": "Dart",
     "topics": [],
     "has_projects": true,
     "has_wiki": true,
     "has_pages": true,
-    "description": "AgriScout is an AI-powered autonomous agricultural robot that monitors plant health and soil conditions using sensors and computer vision. It combines Raspberry Pi, ESP32, machine learning, and cloud technology to detect potential plant diseases, nutrient deficiencies, and soil problems, helping farmers improve crop monitoring and management.",
+    "description": "RouteLK is a smart bus tracking and passenger assistance system that provides real-time bus locations, crowd levels, ETAs, emergency alerts, and seat booking features to improve the public transport experience for passengers and drivers.",
     "team": {
-      "E/22/124": {
-        "name": "R.G.GUNAWARDANA",
-        "email": "e22124@eng.pdn.ac.lk",
+      "E/21/017": {
+        "name": "Thimal Adeesha",
+        "email": "e21017@eng.pdn.ac.lk",
+        "website": "",
+        "github": "https://github.com/Thimal77",
+        "linkedin": "https://www.linkedin.com/in/thimal-liyanage-7a7548304/",
+        "researchgate": "",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/017",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21017.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e21/017/"
+      },
+      "E/21/126": {
+        "name": "Dinithi Epitakaduwa",
+        "email": "e21126@eng.pdn.ac.lk",
+        "website": "",
+        "github": "https://github.com/dinithiepi",
+        "linkedin": "https://www.linkedin.com/in/dinithi-epitakaduwa-6866a1336/",
+        "researchgate": "",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/126",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21126.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e21/126/"
+      },
+      "E/21/372": {
+        "name": "Lakshika Seneviratne",
+        "email": "e21372@eng.pdn.ac.lk",
         "website": "",
         "github": "",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/124",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22124.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/124/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/372",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21372.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e21/372/"
       },
-      "E/22/443": {
-        "name": "W.M.E.N.WIJESINGHE",
-        "email": "e22443@eng.pdn.ac.lk",
+      "E/21/391": {
+        "name": "Walter Ravindu",
+        "email": "e21391@eng.pdn.ac.lk",
         "website": "",
-        "github": "https://github.com/Ewmi2003",
+        "github": "https://github.com/WalterRavindu",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/443",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22443.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/443/"
-      },
-      "E/22/366": {
-        "name": "M.D.S.SENANAYAKE",
-        "email": "e22366@eng.pdn.ac.lk",
-        "website": "",
-        "github": "https://github.com/senara06",
-        "linkedin": "https://www.linkedin.com/in/senara-senanayake-03b0a2354",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/366",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22366.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/366/"
-      },
-      "E/22/232": {
-        "name": "D.F.A.T.D.MATHANGADEERA",
-        "email": "e22232@eng.pdn.ac.lk",
-        "website": "",
-        "github": "",
-        "linkedin": "",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/232",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22232.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/232/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/391",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21391.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e21/391/"
       }
     },
     "supervisors": {
@@ -82,71 +82,105 @@
         "google_scholar": "#"
       }
     },
-    "tags": ["Web", "Embedded Systems"],
-    "name": "e22-3yp-AgriScout"
+    "tags": ["Web", "Embedded Systems", "AWS", "Flutter", "IOT"],
+    "name": "e21-3yp-RouteLK"
   },
-  "e21-4yp-Classification-of-Oral-Ulcers-using-Clinical-Intraoral-Images": {
-    "projName": "Classification of Oral Ulcers using Clinical Intraoral Images",
+  "e21-3yp-Smart-Laser-Distance-Meter": {
+    "projName": "Smart Laser Distance Meter",
     "batch": "E21",
     "category": {
-      "title": "Undergraduate Research Projects",
-      "code": "4yp",
-      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+      "title": "Cyber-Physical Systems Projects",
+      "code": "3yp",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
     },
-    "repo_url": "https://github.com/cepdnaclk/e21-4yp-Classification-of-Oral-Ulcers-using-Clinical-Intraoral-Images",
-    "project_url": "/4yp/e21/Classification-of-Oral-Ulcers-using-Clinical-Intraoral-Images/",
-    "page_url": "https://cepdnaclk.github.io/e21-4yp-Classification-of-Oral-Ulcers-using-Clinical-Intraoral-Images",
-    "api_url": "https://api.github.com/repos/cepdnaclk/e21-4yp-Classification-of-Oral-Ulcers-using-Clinical-Intraoral-Images",
-    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
-    "created_at": "2026-12-01T11:20:32Z",
-    "updated_at": "2026-12-04T03:06:09Z",
+    "repo_url": "https://github.com/cepdnaclk/e21-3yp-Smart-Laser-Distance-Meter",
+    "project_url": "/3yp/e21/Smart-Laser-Distance-Meter/",
+    "page_url": "https://cepdnaclk.github.io/e21-3yp-Smart-Laser-Distance-Meter",
+    "api_url": "https://api.github.com/repos/cepdnaclk/e21-3yp-Smart-Laser-Distance-Meter",
+    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+    "created_at": "2026-01-25T16:47:52Z",
+    "updated_at": "2026-12-11T23:00:16Z",
+    "forks_count": 4,
+    "stars_count": 2,
+    "watchers_count": 2,
+    "language": "Dart",
+    "topics": [
+      "ble",
+      "esp32",
+      "floor-plan",
+      "flutter",
+      "iot",
+      "lidar",
+      "nodejs",
+      "platformio",
+      "postgresql"
+    ],
+    "has_projects": true,
+    "has_wiki": true,
+    "has_pages": true,
+    "description": "Handheld ESP32 + TF-Luna LiDAR meter with a Flutter app that builds 2D/3D floor plans with area and volume, AR scanning and PDF/DXF export.",
+    "team": {},
+    "supervisors": {},
+    "tags": {},
+    "name": "e21-3yp-Smart-Laser-Distance-Meter"
+  },
+  "e22-3yp-Syncrobots": {
+    "projName": "Syncrobots",
+    "batch": "E22",
+    "category": {
+      "title": "Cyber-Physical Systems Projects",
+      "code": "3yp",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+    },
+    "repo_url": "https://github.com/cepdnaclk/e22-3yp-Syncrobots",
+    "project_url": "/3yp/e22/Syncrobots/",
+    "page_url": "https://cepdnaclk.github.io/e22-3yp-Syncrobots",
+    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-Syncrobots",
+    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+    "created_at": "2026-09-29T12:56:20Z",
+    "updated_at": "2026-12-11T11:34:12Z",
     "forks_count": 0,
-    "stars_count": 0,
-    "watchers_count": 0,
+    "stars_count": 1,
+    "watchers_count": 1,
     "language": "Python",
     "topics": [],
     "has_projects": true,
     "has_wiki": true,
     "has_pages": true,
-    "description": "",
-    "team": {
-      "E/21/442": {
-        "name": "Wijenayaka D.L.P.A.",
-        "email": "e21442@eng.pdn.ac.lk",
-        "website": "",
-        "github": "https://github.com/Pushpika101",
-        "linkedin": "https://www.linkedin.com/in/pushpika-anuradha-29a272311/",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/442",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21442.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e21/442/"
-      },
-      "E/21/141": {
-        "name": "Francicso R.D.D.K.",
-        "email": "e21141@eng.pdn.ac.lk",
-        "website": "",
-        "github": "",
-        "linkedin": "",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/141",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21141.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e21/141/"
-      },
-      "E/21/361": {
-        "name": "Sasindu K.T.",
-        "email": "e21361@eng.pdn.ac.lk",
-        "website": "",
-        "github": "https://github.com/KTSasindu",
-        "linkedin": "https://www.linkedin.com/in/ktsasindu",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E21/361",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e21/e21361.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e21/361/"
-      }
-    },
+    "description": "Infrastructure-free formation control for low-cost robot swarms using Ultra-Wideband (UWB) ranging instead of cameras, markers, or GPS. Each follower tracks distances to both the global leader and its immediate predecessor, damping chain oscillations and enabling affordable multi-robot experimentation for student teams.",
+    "team": {},
     "supervisors": {},
-    "tags": ["Final Year Projects"],
-    "name": "e21-4yp-Classification-of-Oral-Ulcers-using-Clinical-Intraoral-Images"
+    "tags": {},
+    "name": "e22-3yp-Syncrobots"
+  },
+  "e22-3yp-SisuSafe": {
+    "projName": "SisuSafe",
+    "batch": "E22",
+    "category": {
+      "title": "Cyber-Physical Systems Projects",
+      "code": "3yp",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+    },
+    "repo_url": "https://github.com/cepdnaclk/e22-3yp-SisuSafe",
+    "project_url": "/3yp/e22/SisuSafe/",
+    "page_url": "https://cepdnaclk.github.io/e22-3yp-SisuSafe",
+    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-SisuSafe",
+    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+    "created_at": "2026-12-11T05:01:58Z",
+    "updated_at": "2026-12-11T05:02:00Z",
+    "forks_count": 0,
+    "stars_count": 0,
+    "watchers_count": 0,
+    "language": null,
+    "topics": [],
+    "has_projects": true,
+    "has_wiki": true,
+    "has_pages": true,
+    "description": "SisuSafe is a smart school uniform badge designed to enhance student safety through indoor location tracking, automatic fall detection, SOS alerts and context-aware voice warnings. A mobile application enables teachers and parents to monitor student safety, receive emergency notifications and respond promptly.",
+    "team": {},
+    "supervisors": {},
+    "tags": ["Web", "Embedded Systems"],
+    "name": "e22-3yp-SisuSafe"
   },
   "e21-3yp-ResQ": {
     "projName": "ResQ",
@@ -162,10 +196,10 @@
     "api_url": "https://api.github.com/repos/cepdnaclk/e21-3yp-ResQ",
     "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
     "created_at": "2026-01-23T15:36:03Z",
-    "updated_at": "2026-12-01T15:57:34Z",
+    "updated_at": "2026-12-10T08:51:33Z",
     "forks_count": 1,
-    "stars_count": 2,
-    "watchers_count": 2,
+    "stars_count": 1,
+    "watchers_count": 1,
     "language": "Java",
     "topics": [],
     "has_projects": true,
@@ -256,296 +290,247 @@
     "tags": ["Web", "Embedded Systems", "Healthcare", "Manikin", "CPR", "Medical", "3YP"],
     "name": "e21-3yp-ResQ"
   },
-  "e22-3yp-fes-foot-drop-orthosis": {
-    "projName": "fes foot drop orthosis",
+  "e22-3yp-AgriEye": {
+    "projName": "AgriEye",
     "batch": "E22",
     "category": {
       "title": "Cyber-Physical Systems Projects",
       "code": "3yp",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
     },
-    "repo_url": "https://github.com/cepdnaclk/e22-3yp-fes-foot-drop-orthosis",
-    "project_url": "/3yp/e22/fes-foot-drop-orthosis/",
-    "page_url": "https://cepdnaclk.github.io/e22-3yp-fes-foot-drop-orthosis",
-    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-fes-foot-drop-orthosis",
+    "repo_url": "https://github.com/cepdnaclk/e22-3yp-AgriEye",
+    "project_url": "/3yp/e22/AgriEye/",
+    "page_url": "https://cepdnaclk.github.io/e22-3yp-AgriEye",
+    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-AgriEye",
     "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
-    "created_at": "2026-10-14T06:39:18Z",
-    "updated_at": "2026-12-01T13:30:04Z",
+    "created_at": "2026-10-12T14:48:21Z",
+    "updated_at": "2026-12-10T07:30:28Z",
     "forks_count": 0,
     "stars_count": 0,
     "watchers_count": 0,
-    "language": "C",
-    "topics": [],
-    "has_projects": true,
-    "has_wiki": true,
-    "has_pages": true,
-    "description": "Closed-loop cyber-physical FES orthosis for foot drop rehabilitation. Combines dual IMUs and plantar pressure sensing with on-device ML for real-time gait detection to restore dorsiflexion, streaming telemetry via BLE to a distributed cloud platform for longitudinal clinical evaluation.",
-    "team": {},
-    "supervisors": {},
-    "tags": ["Web", "Embedded Systems"],
-    "name": "e22-3yp-fes-foot-drop-orthosis"
-  },
-  "e23-3yp-Remote-Swarm-Observation-System": {
-    "projName": "Remote Swarm Observation System",
-    "batch": "E23",
-    "category": {
-      "title": "Cyber-Physical Systems Projects",
-      "code": "3yp",
-      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
-    },
-    "repo_url": "https://github.com/cepdnaclk/e23-3yp-Remote-Swarm-Observation-System",
-    "project_url": "/3yp/e23/Remote-Swarm-Observation-System/",
-    "page_url": "#",
-    "api_url": "https://api.github.com/repos/cepdnaclk/e23-3yp-Remote-Swarm-Observation-System",
-    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
-    "created_at": "2026-10-11T18:15:28Z",
-    "updated_at": "2026-11-30T16:52:05Z",
-    "forks_count": 0,
-    "stars_count": 0,
-    "watchers_count": 0,
-    "language": "Python",
-    "topics": [],
-    "has_projects": true,
-    "has_wiki": true,
-    "has_pages": false,
-    "description": "A distributed dual-arm observation system for swarm robotics. Overhead cameras track robot locations, directing two coordinated robotic arms to automatically follow targets and stream live, close-up video. It features automated zone handoffs and a wireless web dashboard for remote viewing and manual control.",
-    "team": {},
-    "supervisors": {},
-    "tags": {},
-    "name": "e23-3yp-Remote-Swarm-Observation-System"
-  },
-  "e22-3yp-Smart_STEM_Experiment_Kit": {
-    "projName": "Smart_STEM_Experiment_Kit",
-    "batch": "E22",
-    "category": {
-      "title": "Cyber-Physical Systems Projects",
-      "code": "3yp",
-      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
-    },
-    "repo_url": "https://github.com/cepdnaclk/e22-3yp-Smart_STEM_Experiment_Kit",
-    "project_url": "/3yp/e22/Smart_STEM_Experiment_Kit/",
-    "page_url": "https://cepdnaclk.github.io/e22-3yp-Smart_STEM_Experiment_Kit",
-    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-Smart_STEM_Experiment_Kit",
-    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
-    "created_at": "2026-10-12T17:34:17Z",
-    "updated_at": "2026-11-30T11:19:24Z",
-    "forks_count": 0,
-    "stars_count": 0,
-    "watchers_count": 0,
-    "language": "C",
-    "topics": [],
-    "has_projects": true,
-    "has_wiki": true,
-    "has_pages": true,
-    "description": "Reusable STEM experiment kit for school classrooms. One base unit with six swappable sensor modules lets students run many experiments. A touchscreen shows live data, a web dashboard helps teachers, and an AI engine flags unusual readings and explains results simply. CO3060, Dept. of Computer Engineering, University of Peradeniya.",
-    "team": {
-      "E/22/014": {
-        "name": "M. K. H. Ahamed",
-        "email": "e22014@eng.pdn.ac.lk",
-        "website": "https://hafees14.github.io/My_Web_Portfolio/",
-        "github": "https://github.com/Hafees14",
-        "linkedin": "https://www.linkedin.com/in/hafees-ahamed",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/014",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22014.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/014/"
-      },
-      "E/22/034": {
-        "name": "M. A. M. Assadh",
-        "email": "e22034@eng.pdn.ac.lk",
-        "website": "",
-        "github": "",
-        "linkedin": "",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/034",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22034.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/034/"
-      },
-      "E/22/035": {
-        "name": "M. F. M. Ayyash",
-        "email": "e22035@eng.pdn.ac.lk",
-        "website": "",
-        "github": "",
-        "linkedin": "",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/035",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22035.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/035/"
-      },
-      "E/22/036": {
-        "name": "M. N. Aamir",
-        "email": "e22036@eng.pdn.ac.lk",
-        "website": "https://aamirmnaamir.github.io/",
-        "github": "https://github.com/AamirMNAamir",
-        "linkedin": "https://www.linkedin.com/in/aamir-nasoordeen-316023348?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/036",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22036.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/036/"
-      }
-    },
-    "supervisors": {
-      "upuljm@eng.pdn.ac.lk": {
-        "name": "Dr. Upul Jayasinghe",
-        "email": "upuljm@eng.pdn.ac.lk",
-        "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/upul-jayasinghe/",
-        "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/upul-jayasinghe.jpg",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/upuljm",
-        "website": "#",
-        "linkedin": "https://www.linkedin.com/in/upuljm/",
-        "researchgate": "https://www.researchgate.net/profile/Upul-Jayasinghe",
-        "google_scholar": "https://scholar.google.ch/citations?user=9nBn4b0AAAAJ"
-      }
-    },
-    "tags": ["Embedded Systems", "AI", "Web", "Education"],
-    "name": "e22-3yp-Smart_STEM_Experiment_Kit"
-  },
-  "e23-co2060-MPhil-PhD-Lifecycle-Management-System": {
-    "projName": "MPhil PhD Lifecycle Management System",
-    "batch": "E23",
-    "category": {
-      "title": "Software Systems Design Project (CO2060)",
-      "code": "co2060",
-      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/"
-    },
-    "repo_url": "https://github.com/cepdnaclk/e23-co2060-MPhil-PhD-Lifecycle-Management-System",
-    "project_url": "/co2060/e23/MPhil-PhD-Lifecycle-Management-System/",
-    "page_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System",
-    "api_url": "https://api.github.com/repos/cepdnaclk/e23-co2060-MPhil-PhD-Lifecycle-Management-System",
-    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
-    "created_at": "2026-02-04T11:20:29Z",
-    "updated_at": "2026-11-29T10:10:04Z",
-    "forks_count": 2,
-    "stars_count": 2,
-    "watchers_count": 2,
     "language": "TypeScript",
     "topics": [],
     "has_projects": true,
     "has_wiki": true,
     "has_pages": true,
-    "description": "The MPhil & PhD Lifecycle Management System is a centralized web platform to track postgraduate students from registration to thesis submission. It supports supervision, progress reviews, ethics approvals, document management, dashboards, and automated reminders, improving transparency, compliance, and administrative efficiency at faculty level.",
+    "description": "Low-cost, AI-assisted irrigation and climate controller for greenhouses. ESP32 sensors track soil moisture, temperature, humidity and light, and send data via MQTT to a cloud model that decides when to irrigate, ventilate or cool. Relays switch a water valve and exhaust fan, tested against threshold control over a growing cycle.",
     "team": {
-      "E/23/442": {
-        "name": "Pasan Wijerathne",
-        "email": "e23442@eng.pdn.ac.lk",
+      "E/22/364": {
+        "name": "S.M.L.E Senadhipathi",
+        "email": "e22364@eng.pdn.ac.lk",
         "website": "",
-        "github": "https://github.com/pasan3251",
-        "linkedin": "https://www.linkedin.com/in/pasan-wijerathne-857442371?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-        "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/442",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23442.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e23/442/"
-      },
-      "E/23/118": {
-        "name": "Aravinda Gunawardana",
-        "email": "e23118@eng.pdn.ac.lk",
-        "website": "",
-        "github": "https://github.com/Aravinda-04",
+        "github": "",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/118",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23118.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e23/118/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/364",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22364.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/364/"
       },
-      "E/23/178": {
-        "name": "Sandun Kodituwakku",
-        "email": "e23178@eng.pdn.ac.lk",
+      "E/22/159": {
+        "name": "G.K.M JAYANGA",
+        "email": "e22159@eng.pdn.ac.lk",
         "website": "",
-        "github": "https://github.com/sandun-kodi",
+        "github": "",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/178",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23178.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e23/178/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/159",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22159.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/159/"
       },
-      "E/23/023": {
-        "name": "Prabhasara Vidulanka",
-        "email": "e23023@eng.pdn.ac.lk",
+      "E/22/125": {
+        "name": "D.D.S.K.Gunawardhana",
+        "email": "e22125@eng.pdn.ac.lk",
         "website": "",
-        "github": "https://github.com/Prabhasara-Vidulanka",
+        "github": "https://github.com/shashintha24",
+        "linkedin": "https://www.linkedin.com/in/shashintha-kavindhu-0751b0275/",
+        "researchgate": "",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/125",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22125.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/125/"
+      },
+      "E/22/004": {
+        "name": "D.D Abeysinghe",
+        "email": "e22004@eng.pdn.ac.lk",
+        "website": "",
+        "github": "",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E23/023",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e23/e23023.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e23/023/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/004",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22004.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/004/"
       }
     },
-    "supervisors": {},
-    "tags": ["Next.js", "Postgraduate", "Web"],
-    "name": "e23-co2060-MPhil-PhD-Lifecycle-Management-System"
+    "supervisors": {
+      "namal@eng.pdn.ac.lk": {
+        "name": "Dr. Suneth Namal Karunarathna",
+        "email": "namal@eng.pdn.ac.lk",
+        "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/suneth-namal-karunarathna/",
+        "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/suneth-namal-karunarathna.png",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/namal",
+        "website": "#",
+        "linkedin": "https://lk.linkedin.com/in/suneth-namal-b70b8688",
+        "researchgate": "https://www.researchgate.net/profile/Suneth-Namal",
+        "google_scholar": "https://scholar.google.com/citations?user=G39TP7EAAAAJ&hl=en"
+      }
+    },
+    "tags": ["Green House", "Automate"],
+    "name": "e22-3yp-AgriEye"
   },
-  "e22-3yp-himummy": {
-    "projName": "himummy",
+  "e22-3yp-project-OrthoSense": {
+    "projName": "project OrthoSense",
     "batch": "E22",
     "category": {
       "title": "Cyber-Physical Systems Projects",
       "code": "3yp",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
     },
-    "repo_url": "https://github.com/cepdnaclk/e22-3yp-himummy",
-    "project_url": "/3yp/e22/himummy/",
-    "page_url": "https://cepdnaclk.github.io/e22-3yp-himummy",
-    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-himummy",
+    "repo_url": "https://github.com/cepdnaclk/e22-3yp-project-OrthoSense",
+    "project_url": "/3yp/e22/project-OrthoSense/",
+    "page_url": "https://cepdnaclk.github.io/e22-3yp-project-OrthoSense",
+    "api_url": "https://api.github.com/repos/cepdnaclk/e22-3yp-project-OrthoSense",
     "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
-    "created_at": "2026-10-13T13:01:13Z",
-    "updated_at": "2026-11-28T16:04:49Z",
+    "created_at": "2026-10-19T12:41:29Z",
+    "updated_at": "2026-12-10T03:05:17Z",
     "forks_count": 0,
     "stars_count": 0,
     "watchers_count": 0,
-    "language": "Dart",
+    "language": null,
     "topics": [],
     "has_projects": true,
     "has_wiki": true,
     "has_pages": true,
-    "description": "A Maternal Wellbeing Wearable and Smart Baby Monitoring System.",
+    "description": "OrthoSense is a low-cost, AI-powered wearable system for orthopedic rehabilitation monitoring. Using multimodal sensors, ESP32-S3, TinyML, and IoT, it tracks knee movement, pressure, temperature, and impact, detects hazardous movements, and enables remote rehabilitation monitoring through a web dashboard.",
     "team": {
-      "E/22/402": {
-        "name": "H.P.P.E Umanda",
-        "email": "e22402@eng.pdn.ac.lk",
-        "website": "",
-        "github": "",
-        "linkedin": "",
+      "E/22/237": {
+        "name": "M.F.M. Minhaj Ali",
+        "email": "e22237@eng.pdn.ac.lk",
+        "website": "https://www.thecn.com/MM4918",
+        "github": "https://github.com/Agent-X237",
+        "linkedin": "https://www.linkedin.com/in/minhaj-ali-951945188/",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/402",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22402.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/402/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/237",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22237.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/237/"
       },
-      "E/22/425": {
-        "name": "D.S Wellage",
-        "email": "e22425@eng.pdn.ac.lk",
+      "E/22/032": {
+        "name": "K.D. Ashen",
+        "email": "e22032@eng.pdn.ac.lk",
         "website": "",
         "github": "",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/425",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22425.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/425/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/032",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22032.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/032/"
       },
-      "E/22/157": {
-        "name": "R.V Jayalath",
-        "email": "e22157@eng.pdn.ac.lk",
+      "E/22/228": {
+        "name": "W.M.S. Manujitha",
+        "email": "e22228@eng.pdn.ac.lk",
         "website": "",
         "github": "",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/157",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22157.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/157/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/228",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22228.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/228/"
       },
-      "E/22/018": {
-        "name": "A.C.F Akeela",
-        "email": "e22018@eng.pdn.ac.lk",
+      "E/22/280": {
+        "name": "H.C.V. Perera",
+        "email": "e22280@eng.pdn.ac.lk",
         "website": "",
         "github": "",
         "linkedin": "",
         "researchgate": "",
-        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/018",
-        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22018.jpg",
-        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/018/"
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E22/280",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e22/e22280.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e22/280/"
       }
     },
     "supervisors": {},
-    "tags": ["Embedded Systems", "Mobile", "Flutter"],
-    "name": "e22-3yp-himummy"
+    "tags": [
+      "Embedded Systems",
+      "Edge-AI",
+      "TinyML",
+      "IoT Healthcare",
+      "Biomedical Engineering",
+      "ESP32-S3",
+      "Rehabilitation"
+    ],
+    "name": "e22-3yp-project-OrthoSense"
+  },
+  "e20-4yp-Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT": {
+    "projName": "Context Aware Ai Sybil Mitigation WBAN IOMT",
+    "batch": "E20",
+    "category": {
+      "title": "Undergraduate Research Projects",
+      "code": "4yp",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+    },
+    "repo_url": "https://github.com/cepdnaclk/e20-4yp-Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT",
+    "project_url": "/4yp/e20/Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT/",
+    "page_url": "https://cepdnaclk.github.io/e20-4yp-Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT",
+    "api_url": "https://api.github.com/repos/cepdnaclk/e20-4yp-Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT",
+    "thumb_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+    "created_at": "2026-01-21T08:37:40Z",
+    "updated_at": "2026-12-08T00:47:06Z",
+    "forks_count": 1,
+    "stars_count": 1,
+    "watchers_count": 1,
+    "language": "Jupyter Notebook",
+    "topics": [],
+    "has_projects": true,
+    "has_wiki": true,
+    "has_pages": true,
+    "description": "Context-aware, AI-driven self-healing framework for detecting and mitigating Sybil attacks in WBAN-based IoMT networks.",
+    "team": {
+      "E/20/049": {
+        "name": "Chanuka B.D.K.",
+        "email": "e20049@eng.pdn.ac.lk",
+        "website": "",
+        "github": "https://github.com/chanukabdk",
+        "linkedin": "https://www.linkedin.com/in/chanukabdk/",
+        "researchgate": "",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E20/049",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e20/e20049.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e20/049/"
+      },
+      "E/20/318": {
+        "name": "Ranawaka R.A.D.J.I.",
+        "email": "e20318@eng.pdn.ac.lk",
+        "website": "",
+        "github": "https://github.com/janidu0rj",
+        "linkedin": "",
+        "researchgate": "",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E20/318",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e20/e20318.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e20/318/"
+      },
+      "E/20/370": {
+        "name": "Sewmini K.T.R.",
+        "email": "e20370@eng.pdn.ac.lk",
+        "website": "",
+        "github": "",
+        "linkedin": "",
+        "researchgate": "",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/students/E20/370",
+        "profile_image": "https://people.ce.pdn.ac.lk/images/students/e20/e20370.jpg",
+        "profile_url": "https://people.ce.pdn.ac.lk/students/e20/370/"
+      }
+    },
+    "supervisors": {
+      "namal@eng.pdn.ac.lk": {
+        "name": "Dr. Suneth Namal Karunarathna",
+        "email": "namal@eng.pdn.ac.lk",
+        "profile_url": "https://people.ce.pdn.ac.lk/staff/academic/suneth-namal-karunarathna/",
+        "profile_image": "https://people.ce.pdn.ac.lk//images/staff/academic-staff/suneth-namal-karunarathna.png",
+        "api_url": "https://api.ce.pdn.ac.lk/people/v1/staff/namal",
+        "website": "#",
+        "linkedin": "https://lk.linkedin.com/in/suneth-namal-b70b8688",
+        "researchgate": "https://www.researchgate.net/profile/Suneth-Namal",
+        "google_scholar": "https://scholar.google.com/citations?user=G39TP7EAAAAJ&hl=en"
+      }
+    },
+    "tags": ["Final Year Projects"],
+    "name": "e20-4yp-Context-Aware-Ai-Sybil-Mitigation-WBAN-IOMT"
   }
 }
