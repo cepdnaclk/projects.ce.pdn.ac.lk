@@ -9,7 +9,7 @@ description: Project KNOT is a university resource and maintenance management sy
 has_children: false
 parent: E22 Software Systems Design Project (CO2060)
 grand_parent: Software Systems Design Project (CO2060)
-cover_url: /data/categories/co2060/cover_page.jpg
+cover_url: https://cepdnaclk.github.io/e22-co2060-Project-KNOT/data/cover_page.jpg
 thumbnail_url: https://cepdnaclk.github.io/e22-co2060-Project-KNOT/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e22-co2060-Project-KNOT
 page_url: https://cepdnaclk.github.io/e22-co2060-Project-KNOT
