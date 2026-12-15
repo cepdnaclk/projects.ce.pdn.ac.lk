@@ -14,8 +14,8 @@ thumbnail_url: https://cepdnaclk.github.io/e20-3yp-Vescueye/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e20-3yp-Vescueye
 page_url: https://cepdnaclk.github.io/e20-3yp-Vescueye
 forks: 2
-watchers: 0
-stars: 0
+watchers: 1
+stars: 1
 started_on: "2025-01-06T07:43:41Z"
 ---
 
