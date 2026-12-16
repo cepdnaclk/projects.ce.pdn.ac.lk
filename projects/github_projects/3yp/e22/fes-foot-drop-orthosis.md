@@ -14,8 +14,8 @@ thumbnail_url: /data/categories/3yp/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e22-3yp-fes-foot-drop-orthosis
 page_url: https://cepdnaclk.github.io/e22-3yp-fes-foot-drop-orthosis
 forks: 0
-watchers: 0
-stars: 0
+watchers: 1
+stars: 1
 started_on: "2026-10-14T06:39:18Z"
 ---
 
