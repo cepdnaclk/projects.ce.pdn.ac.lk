@@ -15,8 +15,8 @@ thumbnail_url: /data/categories/co227/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e20-co227-MONA-Dashboard
 page_url: https://cepdnaclk.github.io/e20-co227-MONA-Dashboard
 forks: 2
-watchers: 4
-stars: 4
+watchers: 5
+stars: 5
 started_on: "2024-06-17T09:42:22Z"
 ---
 
