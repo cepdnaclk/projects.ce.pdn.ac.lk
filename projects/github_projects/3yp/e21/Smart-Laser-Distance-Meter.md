@@ -12,8 +12,8 @@ thumbnail_url: /data/categories/3yp/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e21-3yp-Smart-Laser-Distance-Meter
 page_url: https://cepdnaclk.github.io/e21-3yp-Smart-Laser-Distance-Meter
 forks: 4
-watchers: 2
-stars: 2
+watchers: 3
+stars: 3
 started_on: "2026-01-25T16:47:52Z"
 ---
 
