@@ -9,10 +9,10 @@ description: A leakage-safe deep learning (RNN) pipeline implemented using an en
 has_children: false
 parent: E23 Neural Networks Projects (CO542)
 grand_parent: Neural Networks Projects (CO542)
-cover_url: /data/categories/co542/cover_page.jpg
-thumbnail_url: /data/categories/co542/thumbnail.jpg
+cover_url: https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10/data/cover_page.jpg
+thumbnail_url: https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10
-page_url: null
+page_url: https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10
 forks: 0
 watchers: 0
 stars: 0
