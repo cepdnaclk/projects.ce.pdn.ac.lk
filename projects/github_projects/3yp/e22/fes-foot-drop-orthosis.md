@@ -9,8 +9,8 @@ description: Closed-loop cyber-physical FES orthosis for foot drop rehabilitatio
 has_children: false
 parent: E22 Cyber-Physical Systems Projects
 grand_parent: Cyber-Physical Systems Projects
-cover_url: /data/categories/3yp/cover_page.jpg
-thumbnail_url: /data/categories/3yp/thumbnail.jpg
+cover_url: https://cepdnaclk.github.io/e22-3yp-fes-foot-drop-orthosis/data/cover_page.jpg
+thumbnail_url: https://cepdnaclk.github.io/e22-3yp-fes-foot-drop-orthosis/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e22-3yp-fes-foot-drop-orthosis
 page_url: https://cepdnaclk.github.io/e22-3yp-fes-foot-drop-orthosis
 forks: 0

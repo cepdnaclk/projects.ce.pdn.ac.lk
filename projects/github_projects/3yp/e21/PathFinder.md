@@ -12,7 +12,7 @@ cover_url: https://cepdnaclk.github.io/e21-3yp-PathFinder/data/cover_page.jpg
 thumbnail_url: https://cepdnaclk.github.io/e21-3yp-PathFinder/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e21-3yp-PathFinder
 page_url: https://cepdnaclk.github.io/e21-3yp-PathFinder
-forks: 4
+forks: 5
 watchers: 1
 stars: 1
 started_on: "2026-02-08T16:21:52Z"
