@@ -11,7 +11,7 @@ cover_url: https://cepdnaclk.github.io/e21-3yp-PetGuard-Pro/data/cover_page.jpg
 thumbnail_url: https://cepdnaclk.github.io/e21-3yp-PetGuard-Pro/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e21-3yp-PetGuard-Pro
 page_url: https://cepdnaclk.github.io/e21-3yp-PetGuard-Pro
-forks: 0
+forks: 1
 watchers: 2
 stars: 2
 started_on: "2026-02-08T16:53:09Z"
