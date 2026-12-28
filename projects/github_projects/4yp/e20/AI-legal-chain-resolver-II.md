@@ -14,8 +14,8 @@ thumbnail_url: https://cepdnaclk.github.io/e20-4yp-AI-legal-chain-resolver-II/da
 repo_url: https://github.com/cepdnaclk/e20-4yp-AI-legal-chain-resolver-II
 page_url: https://cepdnaclk.github.io/e20-4yp-AI-legal-chain-resolver-II
 forks: 2
-watchers: 0
-stars: 0
+watchers: 1
+stars: 1
 started_on: "2026-01-26T02:25:38Z"
 ---
 
