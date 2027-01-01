@@ -8,7 +8,7 @@ description: Real-time traffic sign detection and recognition system on GTSDB be
 has_children: false
 parent: E22 Image Processing Projects (CO543)
 grand_parent: Image Processing Projects (CO543)
-cover_url: /data/categories/co543/cover_page.jpg
+cover_url: https://cepdnaclk.github.io/e22-co543-traffic-sign-detection/data/cover_page.jpg
 thumbnail_url: https://cepdnaclk.github.io/e22-co543-traffic-sign-detection/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e22-co543-traffic-sign-detection
 page_url: https://cepdnaclk.github.io/e22-co543-traffic-sign-detection

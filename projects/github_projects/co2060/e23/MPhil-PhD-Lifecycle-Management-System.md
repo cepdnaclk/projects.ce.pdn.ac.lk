@@ -14,7 +14,7 @@ cover_url: https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management
 thumbnail_url: https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System/data/thumbnail.jpg
 repo_url: https://github.com/cepdnaclk/e23-co2060-MPhil-PhD-Lifecycle-Management-System
 page_url: https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System
-forks: 2
+forks: 3
 watchers: 2
 stars: 2
 started_on: "2026-02-04T11:20:29Z"
